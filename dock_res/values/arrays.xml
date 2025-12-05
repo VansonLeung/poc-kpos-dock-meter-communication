@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="USBType">
+        <item>USB1</item>
+        <item>USB2</item>
+    </string-array>
+
+    <string-array name="BaudRate">
+        <item>9600</item>
+        <item>19200</item>
+        <item>38400</item>
+        <item>57600</item>
+        <item>115200</item>
+    </string-array>
+
+    <string-array name="DataBits">
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+    <string-array name="ParityBit">
+        <item>No Check</item>
+        <item>Odd Check</item>
+        <item>Even Check</item>
+    </string-array>
+
+    <string-array name="StopBit">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    
+    <string-array name="ApFilter">
+        <item>Black List Disabled</item>
+        <item>White List Accessible</item>
+        <item>Close Filter</item>
+    </string-array>
+    
+    <string-array name="BlackWhiteList">
+        <item>Black List</item>
+        <item>White List</item>
+    </string-array>
+
+    <string-array name="BlackWhiteListOperation">
+        <item>Add</item>
+        <item>Delete</item>
+    </string-array>
+
+</resources>

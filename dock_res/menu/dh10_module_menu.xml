@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_ports"
+        android:title="Ports">
+        <menu>
+            <item
+                android:id="@+id/dh10_usb1"
+                android:title="USB1"/>
+            <item
+                android:id="@+id/dh10_usb2"
+                android:title="USB2"/>
+        </menu>
+    </item>
+    <item
+        android:id="@+id/menu_terminal"
+        android:title="Terminal">
+        <menu>
+            <item
+                android:id="@+id/dh10_cashbox"
+                android:title="CashBox"/>
+            <item
+                android:id="@+id/dh10_pinpad"
+                android:title="PINPAD"/>
+            <item
+                android:id="@+id/dh10_scanner"
+                android:title="Scanner"/>
+        </menu>
+    </item>
+</menu>
